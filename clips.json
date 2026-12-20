@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id/main/",
     "githubUrl": "https://github.com/dhikadevi043/one-id"
   },
-  "generatedAt": "2026-12-20T21:48:31Z",
-  "count": 3,
+  "generatedAt": "2026-12-20T22:17:37Z",
+  "count": 4,
   "clips": [
     {
       "id": "S01E01 Romance Dawn",
@@ -174,6 +174,62 @@
           "label": "English (CC)",
           "src": "S01E03 Tell No Tales/subs/english_cc.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-3/main/S01E03%20Tell%20No%20Tales/subs/english_cc.vtt",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "S01E04 The Pirates Are Coming",
+      "folder": "S01E04 The Pirates Are Coming",
+      "title": "S1E4 - The Pirates Are Coming",
+      "description": "S1:E4 — Saat teman-temannya dalam bahaya dan rencana Klahadore sedang dilancarkan, Usopp mencari bantuan para Marinir. Pedang beradu saat pertempuran sengit pecah di rumah Kaya.",
+      "tags": [
+        "Season 1",
+        "S1:E4"
+      ],
+      "repo": "dhikadevi043/one-id-data-4",
+      "branch": "main",
+      "src": "S01E04 The Pirates Are Coming/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-4/main/S01E04%20The%20Pirates%20Are%20Coming/master.m3u8",
+      "thumbnail": "S01E04 The Pirates Are Coming/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-4/main/S01E04%20The%20Pirates%20Are%20Coming/thumb.jpg",
+      "duration": 3839.17,
+      "durationLabel": "1:03:59",
+      "segments": 1439,
+      "fileCount": 1767,
+      "sizeMB": 7719.24,
+      "createdAt": "2026-01-01T11:57:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "S01E04 The Pirates Are Coming/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-4/main/S01E04%20The%20Pirates%20Are%20Coming/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "S01E04 The Pirates Are Coming/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-4/main/S01E04%20The%20Pirates%20Are%20Coming/subs/english_cc.vtt",
           "default": false
         }
       ]
