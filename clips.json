@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id/main/",
     "githubUrl": "https://github.com/dhikadevi043/one-id"
   },
-  "generatedAt": "2026-12-20T22:17:37Z",
-  "count": 4,
+  "generatedAt": "2026-12-20T22:35:37Z",
+  "count": 5,
   "clips": [
     {
       "id": "S01E01 Romance Dawn",
@@ -230,6 +230,62 @@
           "label": "English (CC)",
           "src": "S01E04 The Pirates Are Coming/subs/english_cc.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-4/main/S01E04%20The%20Pirates%20Are%20Coming/subs/english_cc.vtt",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "S01E05 Eat at Baratie",
+      "folder": "S01E05 Eat at Baratie",
+      "title": "S1E5 - Eat at Baratie!",
+      "description": "S1:E5 — Kelompok Bajak Laut Topi Jerami menghadapi lawan pertama mereka. Di restoran ikan terapung, Luffy berteman dengan seorang koki dan Zoro berduel dengan panglima perang.",
+      "tags": [
+        "Season 1",
+        "S1:E5"
+      ],
+      "repo": "dhikadevi043/one-id-data-5",
+      "branch": "main",
+      "src": "S01E05 Eat at Baratie/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-5/main/S01E05%20Eat%20at%20Baratie/master.m3u8",
+      "thumbnail": "S01E05 Eat at Baratie/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-5/main/S01E05%20Eat%20at%20Baratie/thumb.jpg",
+      "duration": 3132.25,
+      "durationLabel": "52:12",
+      "segments": 1044,
+      "fileCount": 1314,
+      "sizeMB": 3951.16,
+      "createdAt": "2026-01-01T11:56:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "S01E05 Eat at Baratie/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-5/main/S01E05%20Eat%20at%20Baratie/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "S01E05 Eat at Baratie/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-5/main/S01E05%20Eat%20at%20Baratie/subs/english_cc.vtt",
           "default": false
         }
       ]
