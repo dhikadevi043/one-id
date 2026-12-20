@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id/main/",
     "githubUrl": "https://github.com/dhikadevi043/one-id"
   },
-  "generatedAt": "2026-12-20T22:58:02Z",
-  "count": 6,
+  "generatedAt": "2026-12-20T23:35:03Z",
+  "count": 7,
   "clips": [
     {
       "id": "S01E01 Romance Dawn",
@@ -342,6 +342,62 @@
           "label": "English (CC)",
           "src": "S01E06 The Chef and the Chore Boy/subs/english_cc.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-6/main/S01E06%20The%20Chef%20and%20the%20Chore%20Boy/subs/english_cc.vtt",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "S01E07 The Girl with the Sawfish Tattoo",
+      "folder": "S01E07 The Girl with the Sawfish Tattoo",
+      "title": "S1E7 - The Girl with the Sawfish Tattoo",
+      "description": "S1:E7 — Sesudah mencapai kesepakatan dengan musuh yang dikenal untuk menemukan Arlong, Luffy dan teman-temannya berlayar ke Kampung Coco dan mengetahui masa lalu misterius Nami.",
+      "tags": [
+        "Season 1",
+        "S1:E7"
+      ],
+      "repo": "dhikadevi043/one-id-data-7",
+      "branch": "main",
+      "src": "S01E07 The Girl with the Sawfish Tattoo/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-7/main/S01E07%20The%20Girl%20with%20the%20Sawfish%20Tattoo/master.m3u8",
+      "thumbnail": "S01E07 The Girl with the Sawfish Tattoo/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-7/main/S01E07%20The%20Girl%20with%20the%20Sawfish%20Tattoo/thumb.jpg",
+      "duration": 3578.08,
+      "durationLabel": "59:38",
+      "segments": 1341,
+      "fileCount": 1649,
+      "sizeMB": 7693.12,
+      "createdAt": "2026-01-01T11:54:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "S01E07 The Girl with the Sawfish Tattoo/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-7/main/S01E07%20The%20Girl%20with%20the%20Sawfish%20Tattoo/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "S01E07 The Girl with the Sawfish Tattoo/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-7/main/S01E07%20The%20Girl%20with%20the%20Sawfish%20Tattoo/subs/english_cc.vtt",
           "default": false
         }
       ]
