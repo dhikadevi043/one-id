@@ -1,0 +1,70 @@
+{
+  "repo": {
+    "owner": "dhikadevi043",
+    "name": "one-id",
+    "branch": "main",
+    "pagesUrl": "https://dhikadevi043.github.io/one-id/",
+    "rawUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id/main/",
+    "githubUrl": "https://github.com/dhikadevi043/one-id"
+  },
+  "generatedAt": "2026-12-20T21:01:49Z",
+  "count": 1,
+  "clips": [
+    {
+      "id": "S01E01 Romance Dawn",
+      "folder": "S01E01 Romance Dawn",
+      "title": "S1E1 - Romance Dawn",
+      "description": "S1:E1 — Terdampar di kapal yang tenggelam, si cuek Luffy memulai perjalanan mencari harta karun raja bajak laut yang hilang. Namun, pertama-tama, dia perlu kru, kapal, dan peta.",
+      "tags": [
+        "Season 1",
+        "S1:E1"
+      ],
+      "repo": "dhikadevi043/one-id-data-1",
+      "branch": "main",
+      "src": "S01E01 Romance Dawn/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-1/main/S01E01%20Romance%20Dawn/master.m3u8",
+      "thumbnail": "S01E01 Romance Dawn/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-1/main/S01E01%20Romance%20Dawn/thumb.jpg",
+      "duration": 3936.13,
+      "durationLabel": "1:05:36",
+      "segments": 1312,
+      "fileCount": 1650,
+      "sizeMB": 4362.55,
+      "createdAt": "2026-01-01T12:00:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "S01E01 Romance Dawn/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-1/main/S01E01%20Romance%20Dawn/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "S01E01 Romance Dawn/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-1/main/S01E01%20Romance%20Dawn/subs/english_cc.vtt",
+          "default": false
+        }
+      ]
+    }
+  ]
+}
