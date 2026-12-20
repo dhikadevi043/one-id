@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id/main/",
     "githubUrl": "https://github.com/dhikadevi043/one-id"
   },
-  "generatedAt": "2026-12-20T23:35:03Z",
-  "count": 7,
+  "generatedAt": "2026-12-20T23:53:56Z",
+  "count": 8,
   "clips": [
     {
       "id": "S01E01 Romance Dawn",
@@ -398,6 +398,62 @@
           "label": "English (CC)",
           "src": "S01E07 The Girl with the Sawfish Tattoo/subs/english_cc.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-7/main/S01E07%20The%20Girl%20with%20the%20Sawfish%20Tattoo/subs/english_cc.vtt",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "S01E08 Worst in the East",
+      "folder": "S01E08 Worst in the East",
+      "title": "S1E8 - Worst in the East",
+      "description": "S1:E8 — Kru Topi Jerami bertekad menumbangkan Arlong dan para Manusia Ikan untuk selamanya. Setelah reuni keluarga yang menegangkan, Luffy makin dekat dengan impiannya.",
+      "tags": [
+        "Season 1",
+        "S1:E8"
+      ],
+      "repo": "dhikadevi043/one-id-data-8",
+      "branch": "main",
+      "src": "S01E08 Worst in the East/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-8/main/S01E08%20Worst%20in%20the%20East/master.m3u8",
+      "thumbnail": "S01E08 Worst in the East/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-8/main/S01E08%20Worst%20in%20the%20East/thumb.jpg",
+      "duration": 3032.21,
+      "durationLabel": "50:32",
+      "segments": 1136,
+      "fileCount": 1398,
+      "sizeMB": 5300.34,
+      "createdAt": "2026-01-01T11:53:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "S01E08 Worst in the East/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-8/main/S01E08%20Worst%20in%20the%20East/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "S01E08 Worst in the East/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-8/main/S01E08%20Worst%20in%20the%20East/subs/english_cc.vtt",
           "default": false
         }
       ]
