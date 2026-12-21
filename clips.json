@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id/main/",
     "githubUrl": "https://github.com/dhikadevi043/one-id"
   },
-  "generatedAt": "2026-12-21T00:17:33Z",
-  "count": 9,
+  "generatedAt": "2026-12-21T00:46:13Z",
+  "count": 10,
   "clips": [
     {
       "id": "S01E01 Romance Dawn",
@@ -510,6 +510,62 @@
           "label": "English",
           "src": "S02E01 The Beginning and the End/subs/english.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-9/main/S02E01%20The%20Beginning%20and%20the%20End/subs/english.vtt",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "S02E02 Good Whale Hunting",
+      "folder": "S02E02 Good Whale Hunting",
+      "title": "S2E2 - Good Whale Hunting",
+      "description": "S2:E2 — Ketika Merry terdampar di perut seekor paus raksasa, Luffy harus membujuk seorang penjaga mercusuar yang galak untuk menyelamatkan teman-teman dan kapalnya.",
+      "tags": [
+        "Season 2",
+        "S2:E2"
+      ],
+      "repo": "dhikadevi043/one-id-data-10",
+      "branch": "main",
+      "src": "S02E02 Good Whale Hunting/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-10/main/S02E02%20Good%20Whale%20Hunting/master.m3u8",
+      "thumbnail": "S02E02 Good Whale Hunting/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-10/main/S02E02%20Good%20Whale%20Hunting/thumb.jpg",
+      "duration": 3813.33,
+      "durationLabel": "1:03:33",
+      "segments": 1429,
+      "fileCount": 1755,
+      "sizeMB": 7816.8,
+      "createdAt": "2026-01-01T11:51:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "S02E02 Good Whale Hunting/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-10/main/S02E02%20Good%20Whale%20Hunting/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "S02E02 Good Whale Hunting/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-10/main/S02E02%20Good%20Whale%20Hunting/subs/english.vtt",
           "default": false
         }
       ]
