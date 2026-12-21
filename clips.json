@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id/main/",
     "githubUrl": "https://github.com/dhikadevi043/one-id"
   },
-  "generatedAt": "2026-12-21T01:43:58Z",
-  "count": 13,
+  "generatedAt": "2026-12-21T02:01:55Z",
+  "count": 14,
   "clips": [
     {
       "id": "S01E01 Romance Dawn",
@@ -734,6 +734,62 @@
           "label": "English",
           "src": "S02E05 Wax On, Wax Off/subs/english.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-13/main/S02E05%20Wax%20On%2C%20Wax%20Off/subs/english.vtt",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "S02E06 Nami Deerest",
+      "folder": "S02E06 Nami Deerest",
+      "title": "S2E6 - Nami Deerest",
+      "description": "S2:E6 — Saat Nami terkena penyakit misterius, Luffy dan Sanji menjalani misi berbahaya untuk menyelamatkannya. Smoker dan Tashigi menyelidiki pos Angkatan Laut.",
+      "tags": [
+        "Season 2",
+        "S2:E6"
+      ],
+      "repo": "dhikadevi043/one-id-data-14",
+      "branch": "main",
+      "src": "S02E06 Nami Deerest/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-14/main/S02E06%20Nami%20Deerest/master.m3u8",
+      "thumbnail": "S02E06 Nami Deerest/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-14/main/S02E06%20Nami%20Deerest/thumb.jpg",
+      "duration": 3313.5,
+      "durationLabel": "55:14",
+      "segments": 1242,
+      "fileCount": 1528,
+      "sizeMB": 4293.86,
+      "createdAt": "2026-01-01T11:47:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "S02E06 Nami Deerest/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-14/main/S02E06%20Nami%20Deerest/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "S02E06 Nami Deerest/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-14/main/S02E06%20Nami%20Deerest/subs/english.vtt",
           "default": false
         }
       ]
