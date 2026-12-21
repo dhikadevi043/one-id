@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id/main/",
     "githubUrl": "https://github.com/dhikadevi043/one-id"
   },
-  "generatedAt": "2026-12-21T02:18:19Z",
-  "count": 15,
+  "generatedAt": "2026-12-21T02:36:22Z",
+  "count": 16,
   "clips": [
     {
       "id": "S01E01 Romance Dawn",
@@ -846,6 +846,62 @@
           "label": "English",
           "src": "S02E07 Reindeer Shames/subs/english.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-15/main/S02E07%20Reindeer%20Shames/subs/english.vtt",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "S02E08 Deer and Loathing in Drum Kingdom",
+      "folder": "S02E08 Deer and Loathing in Drum Kingdom",
+      "title": "S2E8 - Deer and Loathing in Drum Kingdom",
+      "description": "S2:E8 — Kelompok Topi Jerami ikut mendukung perjuangan penduduk Pulau Drum ketika Raja Wapol dan tentara monsternya datang lagi untuk merebut kembali takhta.",
+      "tags": [
+        "Season 2",
+        "S2:E8"
+      ],
+      "repo": "dhikadevi043/one-id-data-16",
+      "branch": "main",
+      "src": "S02E08 Deer and Loathing in Drum Kingdom/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-16/main/S02E08%20Deer%20and%20Loathing%20in%20Drum%20Kingdom/master.m3u8",
+      "thumbnail": "S02E08 Deer and Loathing in Drum Kingdom/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-16/main/S02E08%20Deer%20and%20Loathing%20in%20Drum%20Kingdom/thumb.jpg",
+      "duration": 3831.92,
+      "durationLabel": "1:03:52",
+      "segments": 1277,
+      "fileCount": 1605,
+      "sizeMB": 4681.49,
+      "createdAt": "2026-01-01T11:45:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "S02E08 Deer and Loathing in Drum Kingdom/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-16/main/S02E08%20Deer%20and%20Loathing%20in%20Drum%20Kingdom/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "S02E08 Deer and Loathing in Drum Kingdom/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-16/main/S02E08%20Deer%20and%20Loathing%20in%20Drum%20Kingdom/subs/english.vtt",
           "default": false
         }
       ]
