@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id/main/",
     "githubUrl": "https://github.com/dhikadevi043/one-id"
   },
-  "generatedAt": "2026-12-20T23:53:56Z",
-  "count": 8,
+  "generatedAt": "2026-12-21T00:17:33Z",
+  "count": 9,
   "clips": [
     {
       "id": "S01E01 Romance Dawn",
@@ -454,6 +454,62 @@
           "label": "English (CC)",
           "src": "S01E08 Worst in the East/subs/english_cc.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-8/main/S01E08%20Worst%20in%20the%20East/subs/english_cc.vtt",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "S02E01 The Beginning and the End",
+      "folder": "S02E01 The Beginning and the End",
+      "title": "S2E1 - The Beginning and the End",
+      "description": "S2:E1 — Bersiap menuju Grand Line, Kelompok Topi Jerami mengunjungi Kota Logue, tempat lahirnya Era Keemasan Bajak Laut. Di sana, para rival lama dan baru telah menanti.",
+      "tags": [
+        "Season 2",
+        "S2:E1"
+      ],
+      "repo": "dhikadevi043/one-id-data-9",
+      "branch": "main",
+      "src": "S02E01 The Beginning and the End/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-9/main/S02E01%20The%20Beginning%20and%20the%20End/master.m3u8",
+      "thumbnail": "S02E01 The Beginning and the End/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-9/main/S02E01%20The%20Beginning%20and%20the%20End/thumb.jpg",
+      "duration": 4019.25,
+      "durationLabel": "1:06:59",
+      "segments": 1506,
+      "fileCount": 1850,
+      "sizeMB": 5786.85,
+      "createdAt": "2026-01-01T11:52:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "S02E01 The Beginning and the End/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-9/main/S02E01%20The%20Beginning%20and%20the%20End/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "S02E01 The Beginning and the End/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-9/main/S02E01%20The%20Beginning%20and%20the%20End/subs/english.vtt",
           "default": false
         }
       ]
