@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id/main/",
     "githubUrl": "https://github.com/dhikadevi043/one-id"
   },
-  "generatedAt": "2026-12-21T01:03:21Z",
-  "count": 11,
+  "generatedAt": "2026-12-21T01:23:16Z",
+  "count": 12,
   "clips": [
     {
       "id": "S01E01 Romance Dawn",
@@ -622,6 +622,62 @@
           "label": "English",
           "src": "S02E03 Whisky Business/subs/english.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-11/main/S02E03%20Whisky%20Business/subs/english.vtt",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "S02E04 Big Trouble in Little Garden",
+      "folder": "S02E04 Big Trouble in Little Garden",
+      "title": "S2E4 - Big Trouble in Little Garden",
+      "description": "S2:E4 — Kehadiran awak baru di kapal meningkatkan risiko. Di pulau tropis Little Garden, kru menghadapi petualangan yang luar biasa besar.",
+      "tags": [
+        "Season 2",
+        "S2:E4"
+      ],
+      "repo": "dhikadevi043/one-id-data-12",
+      "branch": "main",
+      "src": "S02E04 Big Trouble in Little Garden/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-12/main/S02E04%20Big%20Trouble%20in%20Little%20Garden/master.m3u8",
+      "thumbnail": "S02E04 Big Trouble in Little Garden/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-12/main/S02E04%20Big%20Trouble%20in%20Little%20Garden/thumb.jpg",
+      "duration": 3260.17,
+      "durationLabel": "54:20",
+      "segments": 1222,
+      "fileCount": 1502,
+      "sizeMB": 5487.42,
+      "createdAt": "2026-01-01T11:49:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "S02E04 Big Trouble in Little Garden/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-12/main/S02E04%20Big%20Trouble%20in%20Little%20Garden/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "S02E04 Big Trouble in Little Garden/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/dhikadevi043/one-id-data-12/main/S02E04%20Big%20Trouble%20in%20Little%20Garden/subs/english.vtt",
           "default": false
         }
       ]
